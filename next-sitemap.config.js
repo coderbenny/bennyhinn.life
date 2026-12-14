@@ -7,7 +7,8 @@ module.exports = {
   // "daily" on every URL is a low-quality signal to crawlers.
   changefreq: 'weekly',
   priority: 0.7,
-  exclude: ['/api/*'],
+  // The blog moved to blog.bennyhinn.life, which has its own sitemap.
+  exclude: ['/api/*', '/blog', '/blog/*'],
   transform: async (config, path) => {
     let priority = 0.7;
     if (path === '/') priority = 1.0;

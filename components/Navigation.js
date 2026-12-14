@@ -51,7 +51,7 @@ export default function Navigation({ currentSlide, onNavigate }) {
                 {item}
               </button>
             ))}
-            <Link href="/blog" className="nav-link">
+            <Link href="https://blog.bennyhinn.life/" className="nav-link">
               Blog
             </Link>
             <a href="https://studio.bennyhinn.life" target="_blank" rel="noopener noreferrer" className="nav-link ml-4 px-3 py-1.5 rounded-full border border-coral-500/30 text-coral-500 hover:bg-coral-500 hover:text-white transition-colors flex items-center gap-1 text-sm font-medium">
@@ -88,7 +88,7 @@ export default function Navigation({ currentSlide, onNavigate }) {
             </button>
           ))}
           <Link
-            href="/blog"
+            href="https://blog.bennyhinn.life/"
             className="mobile-menu-link"
             style={{ animationDelay: menuOpen ? `${navItems.length * 0.08}s` : '0s' }}
           >

@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 const NAV = [
   { href: '/', label: 'Portfolio' },
-  { href: '/blog', label: 'Blog' },
+  { href: 'https://blog.bennyhinn.life/', label: 'Blog' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];

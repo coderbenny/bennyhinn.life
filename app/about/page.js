@@ -59,7 +59,7 @@ export default function AboutPage() {
         that make the &quot;just scale it&quot; advice useless.
       </p>
       <p>
-        So the articles here are first-hand write-ups of problems I hit in production and how I
+        So the articles on <a href="https://blog.bennyhinn.life/">my blog</a> are first-hand write-ups of problems I hit in production and how I
         actually resolved them: schema decisions, idempotency guarantees, race conditions, model
         serving, CI/CD gates. The code samples are drawn from real systems rather than invented for
         illustration. Where an approach has a downside, I try to say so.

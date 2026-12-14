@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="max-w-4xl mx-auto px-6 py-10 flex flex-col gap-6">
         <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
           <Link href="/" className="hover:text-[#ff6b6b] transition-colors">Portfolio</Link>
-          <Link href="/blog" className="hover:text-[#ff6b6b] transition-colors">Blog</Link>
+          <Link href="https://blog.bennyhinn.life/" className="hover:text-[#ff6b6b] transition-colors">Blog</Link>
           <Link href="/about" className="hover:text-[#ff6b6b] transition-colors">About</Link>
           <Link href="/contact" className="hover:text-[#ff6b6b] transition-colors">Contact</Link>
           <Link href="/privacy-policy" className="hover:text-[#ff6b6b] transition-colors">Privacy Policy</Link>
