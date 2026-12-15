@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
       active="/privacy-policy"
       title="PRIVACY POLICY"
       intro="What this site collects, why, and how to opt out."
-      updated="24 August 2026"
+      updated="15 December 2026"
     >
       <p>
         This Privacy Policy explains how <strong>bennyhinn.life</strong> (&quot;the site&quot;,
@@ -115,6 +115,10 @@ export default function PrivacyPolicyPage() {
       <ul>
         <li>
           <strong>Google AdSense</strong> &mdash; advertising delivery and measurement.
+        </li>
+        <li>
+          <strong>Cloudflare Web Analytics</strong> &mdash; counts page visits, without cookies and
+          without collecting personal data, so we can see which pages are read.
         </li>
         <li>
           <strong>Resend</strong> &mdash; delivery of contact-form messages by email.

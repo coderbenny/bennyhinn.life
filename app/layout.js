@@ -4,6 +4,7 @@ import GlobalCursor from "@/components/GlobalCursor";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Footer from "@/components/Footer";
 import AdSenseScript from "@/components/AdSenseScript";
+import CloudflareAnalytics from "@/components/CloudflareAnalytics";
 import { SHARE_IMAGE } from "@/constants/seo";
 
 /* =========================
@@ -123,6 +124,9 @@ export default function RootLayout({ children }) {
 
         {/* Google AdSense, on every page but the house */}
         <AdSenseScript />
+
+        {/* Visit counts (Cloudflare Web Analytics, no cookies) */}
+        <CloudflareAnalytics />
       </body>
     </html>
   );
