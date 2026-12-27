@@ -3,6 +3,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { HOUSE_URL } from '@/constants/sites';
 
 export default function Navigation({ currentSlide, onNavigate }) {
   const navItems = ['About', 'Stack', 'Work', 'Experience', 'Contact'];
@@ -54,6 +55,9 @@ export default function Navigation({ currentSlide, onNavigate }) {
             <Link href="https://blog.bennyhinn.life/" className="nav-link">
               Blog
             </Link>
+            <a href={HOUSE_URL} className="nav-link">
+              3D House
+            </a>
             <a href="https://studio.bennyhinn.life" target="_blank" rel="noopener noreferrer" className="nav-link ml-4 px-3 py-1.5 rounded-full border border-coral-500/30 text-coral-500 hover:bg-coral-500 hover:text-white transition-colors flex items-center gap-1 text-sm font-medium">
               Studio <span className="text-[10px]">↗</span>
             </a>
@@ -96,13 +100,21 @@ export default function Navigation({ currentSlide, onNavigate }) {
             <span className="mobile-menu-text">Blog</span>
           </Link>
           <a
+            href={HOUSE_URL}
+            className="mobile-menu-link"
+            style={{ animationDelay: menuOpen ? `${(navItems.length + 1) * 0.08}s` : '0s' }}
+          >
+            <span className="mobile-menu-number">0{navItems.length + 2}</span>
+            <span className="mobile-menu-text">3D House</span>
+          </a>
+          <a
             href="https://studio.bennyhinn.life"
             target="_blank"
             rel="noopener noreferrer"
             className="mobile-menu-link text-coral-500"
-            style={{ animationDelay: menuOpen ? `${(navItems.length + 1) * 0.08}s` : '0s' }}
+            style={{ animationDelay: menuOpen ? `${(navItems.length + 2) * 0.08}s` : '0s' }}
           >
-            <span className="mobile-menu-number">0{navItems.length + 2}</span>
+            <span className="mobile-menu-number">0{navItems.length + 3}</span>
             <span className="mobile-menu-text">Studio ↗</span>
           </a>
         </div>

@@ -1,4 +1,4 @@
-// components/ClassicHome.js: the original one-page portfolio, served at /classic.
+// components/ClassicHome.js: the original one-page portfolio, served at / on bennyhinn.life.
 'use client';
 
 import { useEffect, useState, useCallback } from 'react';

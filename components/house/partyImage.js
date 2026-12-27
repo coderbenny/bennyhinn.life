@@ -125,7 +125,7 @@ export function resultsImage(results, code) {
   ctx.textAlign = 'center';
   ctx.fillStyle = '#8b949e';
   ctx.font = `500 30px ${SANS}`;
-  ctx.fillText('Play at bennyhinn.life: /party on the desk terminal', W / 2, H - 70);
+  ctx.fillText('Play at 3d.bennyhinn.life: /party on the desk terminal', W / 2, H - 70);
   ctx.fillStyle = '#30363d';
   ctx.font = `500 22px ${MONO}`;
   ctx.fillText(`room ${code}`, W / 2, H - 36);

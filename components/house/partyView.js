@@ -69,5 +69,5 @@ export const REASONS = { wall: 'hit the wall', self: 'bit their tail', time: 'ma
 /** The results as text, for sharing. */
 export function resultsText(results) {
   const lines = results.ranking.map((r) => `${medal(r.place)} ${r.name}: ${r.score}`);
-  return `🐍 Snake party at bennyhinn.life\n${lines.join('\n')}`;
+  return `🐍 Snake party at 3d.bennyhinn.life\n${lines.join('\n')}`;
 }

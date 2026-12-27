@@ -9,7 +9,7 @@ export default function ShareButton({ title, url }) {
     e.preventDefault();
     e.stopPropagation();
 
-    const fullUrl = url.startsWith('http') ? url : `https://bennyhinn.life${url}`;
+    const fullUrl = url.startsWith('http') ? url : `https://www.bennyhinn.life${url}`;
 
     if (navigator.share) {
       try {

@@ -2,9 +2,9 @@
 
 import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
-import Link from 'next/link';
 import SoundToggle from './SoundToggle';
 import styles from './house.module.css';
+import { MAIN_URL } from '@/constants/sites';
 
 const House = dynamic(() => import('./House'), { ssr: false, loading: () => null });
 
@@ -70,9 +70,9 @@ export default function HouseLoader() {
       <div className={styles.chrome}>
         <span className={styles.name}>Benny Hinn</span>
         <span className={styles.chromeActions}>
-          <Link href="/classic" className={styles.skip}>
+          <a href={MAIN_URL} className={styles.skip}>
             Skip to site
-          </Link>
+          </a>
           <SoundToggle />
         </span>
       </div>

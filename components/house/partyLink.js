@@ -46,7 +46,7 @@ export function partyFromSearch(search) {
 
 /** What goes with the link when it's shared (WhatsApp and the like). */
 export const shareText = (hostName) =>
-  hostName ? `${hostName} invites you to a game of Snake at bennyhinn.life. Up to 5 players, 3 minutes. Join:` : 'A game of Snake at bennyhinn.life. Up to 5 players, 3 minutes. Join:';
+  hostName ? `${hostName} invites you to a game of Snake at 3d.bennyhinn.life. Up to 5 players, 3 minutes. Join:` : 'A game of Snake at 3d.bennyhinn.life. Up to 5 players, 3 minutes. Join:';
 
 /** The party name the room server routes on (SnakeParty, kebab-cased by PartyServer). */
 export const PARTY_NAME = 'snake-party';

@@ -25,12 +25,12 @@ export async function generateMetadata({ params }) {
     return { title: 'Post Not Found' };
   }
 
-  const url = `https://bennyhinn.life/blog/${slug}`;
+  const url = `https://www.bennyhinn.life/blog/${slug}`;
   const defaultImage = SHARE_IMAGE_URL;
   const imageUrl = post.meta.image
     ? post.meta.image.startsWith('http')
       ? post.meta.image
-      : `https://bennyhinn.life${post.meta.image}`
+      : `https://www.bennyhinn.life${post.meta.image}`
     : defaultImage;
 
   return {
@@ -72,11 +72,11 @@ export default async function BlogPost({ params }) {
 
   const contentHtml = await markdownToHtml(post.content);
   const related = getRelatedPosts(slug, 3);
-  const url = `https://bennyhinn.life/blog/${slug}`;
+  const url = `https://www.bennyhinn.life/blog/${slug}`;
   const imageUrl = post.meta.image
     ? post.meta.image.startsWith('http')
       ? post.meta.image
-      : `https://bennyhinn.life${post.meta.image}`
+      : `https://www.bennyhinn.life${post.meta.image}`
     : SHARE_IMAGE_URL;
 
   const jsonLd = {
@@ -97,7 +97,7 @@ export default async function BlogPost({ params }) {
     publisher: {
       '@type': 'Person',
       name: AUTHOR.name,
-      url: 'https://bennyhinn.life',
+      url: 'https://www.bennyhinn.life',
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     keywords: post.meta.tags.join(', '),
@@ -109,8 +109,8 @@ export default async function BlogPost({ params }) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://bennyhinn.life' },
-      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://bennyhinn.life/blog' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.bennyhinn.life' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.bennyhinn.life/blog' },
       { '@type': 'ListItem', position: 3, name: post.meta.title, item: url },
     ],
   };

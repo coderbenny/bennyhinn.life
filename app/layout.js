@@ -36,7 +36,7 @@ export const viewport = {
    SEO Metadata (2025 Ready)
 ========================= */
 export const metadata = {
-  metadataBase: new URL("https://bennyhinn.life"),
+  metadataBase: new URL("https://www.bennyhinn.life"),
 
   title: {
     default: "Benny Hinn Mathew | Software Engineer",
@@ -55,7 +55,7 @@ export const metadata = {
     "Web Systems Engineer",
   ],
 
-  authors: [{ name: "Benny Hinn Mathew", url: "https://bennyhinn.life" }],
+  authors: [{ name: "Benny Hinn Mathew", url: "https://www.bennyhinn.life" }],
   creator: "Benny Hinn Mathew",
   publisher: "Benny Hinn Mathew",
 
@@ -79,7 +79,7 @@ export const metadata = {
     title: "Benny Hinn Mathew | Software Engineer",
     description:
       "Full Stack software engineer building scalable, production-ready web systems.",
-    url: "https://bennyhinn.life",
+    url: "https://www.bennyhinn.life",
     siteName: "Benny Hinn Mathew",
     images: [SHARE_IMAGE],
     locale: "en_KE",
