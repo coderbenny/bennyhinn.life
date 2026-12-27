@@ -8,4 +8,4 @@ export const SHARE_IMAGE = {
   alt: 'Benny Hinn Mathew, full-stack and AI engineer: his house at dusk, at bennyhinn.life',
 };
 
-export const SHARE_IMAGE_URL = `https://bennyhinn.life${SHARE_IMAGE.url}`;
+export const SHARE_IMAGE_URL = `https://www.bennyhinn.life${SHARE_IMAGE.url}`;

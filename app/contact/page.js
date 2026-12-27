@@ -10,7 +10,7 @@ export const metadata = {
   openGraph: {
     title: 'Contact | Benny Hinn Mathew',
     description: 'Email, phone, WhatsApp or send a message directly.',
-    url: 'https://bennyhinn.life/contact',
+    url: 'https://www.bennyhinn.life/contact',
     type: 'website',
     images: [SHARE_IMAGE],
   },

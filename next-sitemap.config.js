@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://bennyhinn.life',
+  siteUrl: 'https://www.bennyhinn.life',
   generateRobotsTxt: true,
   sitemapSize: 7000,
   // Weekly is honest for a site that publishes on a considered cadence;

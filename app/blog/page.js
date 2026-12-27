@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: 'Blog | Benny Hinn Mathew',
     description: 'Thoughts, technical deep dives, and reflections on building scalable software and AI systems.',
-    url: 'https://bennyhinn.life/blog',
+    url: 'https://www.bennyhinn.life/blog',
     siteName: 'Benny Hinn Mathew',
     images: [SHARE_IMAGE],
     locale: 'en_KE',

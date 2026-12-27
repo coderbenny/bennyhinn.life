@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { MAIN_URL, HOUSE_URL } from '@/constants/sites';
 
-// bennyhinn.life serves the portfolio page at /. 3d.bennyhinn.life serves
+// www.bennyhinn.life serves the portfolio page at /. 3d.bennyhinn.life serves
 // the 3D house, which is the page at /the-house, and nothing else: every other
 // page address there goes to the same page on the main domain.
 // In development, 3d.localhost:3000 is the house.

@@ -11,7 +11,7 @@ export const metadata = {
     title: 'About | Benny Hinn Mathew',
     description:
       'Who writes this site: a Nairobi-based VAS and full-stack engineer working on telecom services, AI workflows and marketplace platforms.',
-    url: 'https://bennyhinn.life/about',
+    url: 'https://www.bennyhinn.life/about',
     type: 'profile',
     images: [SHARE_IMAGE],
   },
