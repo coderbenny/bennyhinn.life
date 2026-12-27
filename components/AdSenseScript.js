@@ -1,15 +1,17 @@
 'use client';
 
 import Script from 'next/script';
-import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
 
 // Google AdSense, loaded after hydration so it never blocks the first paint.
-// Not on the home page: the 3D house has no ads in it. (A visitor who comes
-// to the house from another page already has the script; the house hides
-// what it would place, see HouseLoader.)
+// Not in the 3D house (3d.bennyhinn.life), which has no ads. The house is
+// told apart by its host, known only in the browser; the script loads after
+// hydration anyway. (The house also hides anything AdSense places, see
+// HouseLoader.)
 export default function AdSenseScript() {
-  const path = usePathname();
-  if (path === '/') return null;
+  const [inHouse, setInHouse] = useState(true);
+  useEffect(() => setInHouse(window.location.hostname.startsWith('3d.')), []);
+  if (inHouse) return null;
   return (
     <Script
       id="adsbygoogle-init"

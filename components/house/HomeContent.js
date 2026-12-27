@@ -1,10 +1,10 @@
-import Link from 'next/link';
 import { PROJECTS } from '@/constants/projects';
 import { TECH_STACK } from '@/constants/skills';
 import { EXPERIENCE } from '@/constants/experience';
 import { CONTACTS } from '@/constants/contact';
 import { ARTIST, TRACKS, trackUrl } from '@/constants/music';
 import styles from './house.module.css';
+import { MAIN_URL } from '@/constants/sites';
 
 // Everything in the house, as readable HTML. Shown when the house cannot load.
 export default function HomeContent() {
@@ -17,7 +17,7 @@ export default function HomeContent() {
           services, and I make music as {ARTIST.name}.
         </p>
         <p>
-          <Link href="/classic">Open the full portfolio page</Link>
+          <a href={MAIN_URL}>Open the full portfolio page</a>
         </p>
       </header>
 

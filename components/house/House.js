@@ -3,7 +3,6 @@
 import { Suspense, useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { PerformanceMonitor } from '@react-three/drei';
-import Link from 'next/link';
 import Walkway from './Walkway';
 import Sky from './Sky';
 import { FPS_BOUNDS, getQuality } from './quality';
@@ -37,6 +36,7 @@ import PartyPanel, { useParty } from './PartyPanel';
 import { INVITE, openParty } from './partyStore';
 import useSpotHistory from './useSpotHistory';
 import styles from './house.module.css';
+import { MAIN_URL } from '@/constants/sites';
 
 // Wide enough for panels to sit beside the scene rather than over it
 // (matches the panel's breakpoint in house.module.css).
@@ -609,9 +609,9 @@ export default function House({ onReady }) {
               Back
             </button>
             {at === 'entry' && (
-              <Link href="/classic" className={styles.keyButton}>
+              <a href={MAIN_URL} className={styles.keyButton}>
                 See the full portfolio
-              </Link>
+              </a>
             )}
           </div>
         </div>
